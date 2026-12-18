@@ -1,7 +1,7 @@
 <h1 align="center">Hey 👋, I'm Jiezhou</h1>
 
 <p align="center">
-  <em>Software Engineer · Go / Java / JS · AI Agent Builder · Payments & FinTech</em>
+  <em>Software Engineer · Go / Java / JS · AI Agent Builder · Trading & Payments</em>
 </p>
 
 <p align="center">
@@ -15,8 +15,8 @@
 ### 🧑‍💻 About Me
 
 - 📍 Based in **Hangzhou, China**
-- 🔧 3+ years of engineering experience in **cross-border payments** (acquiring, clearing, settlement, reconciliation) and high-concurrency distributed systems
-- 🚀 Focused on **Go backend engineering**, **AI Agent systems**, and **product-minded engineering**
+- 🔧 3+ years of engineering experience in **trading systems** and **cross-border payments** (acquiring, clearing, settlement, reconciliation)
+- 🚀 Focused on **Go backend engineering**, **AI Agent systems**, and **high-concurrency distributed systems**
 - 🤖 Building multi-agent workflows with **ReAct**, **Tool Calling**, **RAG**, **Plan-Execute-Replan**, and **DAG orchestration**
 - 🛠️ Heavy practitioner of AI-native engineering — **Claude Code**, **Cursor**, and project-level **`CLAUDE.md`** workflows
 
@@ -27,9 +27,9 @@
 | Area | Stack |
 |------|-------|
 | **Languages** | Go · Java · JavaScript / TypeScript |
+| **Trading & Payments** | Trading Core & Cashier · Clearing & Settlement · ISO 8583 / ISO 20022 · FSM & Multi-Layer Idempotency |
 | **AI & Agents** | Eino · Multi-Agent · RAG · Tool Calling · Prompt & Context Engineering |
 | **Data & Infra** | MySQL · MongoDB · Redis · Kafka · Linux · Docker · Kubernetes |
-| **Domain** | Cross-Border Payments · Trading & Settlement · High-Concurrency Optimization |
 
 ---
 
@@ -37,11 +37,10 @@
 
 | Project | Description |
 |---------|-------------|
-| [**PayRoute**](https://github.com/zhoujie0420/payroute) | AI-powered smart payment routing gateway |
+| [**PayRoute**](https://github.com/zhoujie0420/payroute) | AI-powered smart payment routing gateway (Go) |
 | [**social-ops-agent**](https://github.com/zhoujie0420/social-ops-agent) | Guardrail-first multi-platform social ops workspace & Agent scaffold |
 | [**briefing-desk**](https://github.com/zhoujie0420/briefing-desk) | Browser-native daily briefing agent (static, zero backend) |
-| [**gopay**](https://github.com/zhoujie0420/gopay) | Personal payment gateway built with Go |
-| [**FluencyLab**](https://github.com/zhoujie0420/FluencyLab) | Language learning application |
+| [**FluencyLab**](https://github.com/zhoujie0420/FluencyLab) | Language learning application (Go) |
 | [**Vital**](https://github.com/zhoujie0420/Vital) | Personal health & wellness tracker |
 
 ---
