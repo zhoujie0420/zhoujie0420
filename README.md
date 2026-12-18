@@ -33,6 +33,17 @@
 
 ---
 
+### 🌐 Open Source Contributions
+
+- [**stablyai/orca**](https://github.com/stablyai/orca) *(AI Agent & Multi-Bot Orchestration)*
+  - [#72187](https://github.com/stablyai/orca/pull/72187) `Merged` — Clarified CLI guidance for stopping workers attached to external terminals
+  - [#72273](https://github.com/stablyai/orca/pull/72273) `In Review` — Exposed created worktree `instanceId` on worker orchestration effects
+  - [#72280](https://github.com/stablyai/orca/pull/72280) `In Review` — Disabled Claude Code auto-memory in bot sessions
+- [**openminion/openminion**](https://github.com/openminion/openminion) *(Local-First AI Agent Runtime)*
+  - [#878](https://github.com/openminion/openminion/pull/878) `In Review` — Added preflight conflict detection in `MemoryMerger` direct error mode
+
+---
+
 ### 🛠️ Selected Public Projects
 
 | Project | Description |
