@@ -41,18 +41,6 @@
 
 ---
 
-### 🛠️ Selected Public Projects
-
-| Project | Description |
-|---------|-------------|
-| [**PayRoute**](https://github.com/zhoujie0420/payroute) | AI-powered smart payment routing gateway (Go) |
-| [**social-ops-agent**](https://github.com/zhoujie0420/social-ops-agent) | Guardrail-first multi-platform social ops workspace & Agent scaffold |
-| [**briefing-desk**](https://github.com/zhoujie0420/briefing-desk) | Browser-native daily briefing agent (static, zero backend) |
-| [**FluencyLab**](https://github.com/zhoujie0420/FluencyLab) | Language learning application (Go) |
-| [**Vital**](https://github.com/zhoujie0420/Vital) | Personal health & wellness tracker |
-
----
-
 <p align="center">
   <em>"Write code that writes code, build agents that solve problems."</em>
 </p>
