@@ -35,6 +35,7 @@
 
 ### 🌐 Open Source Contributions
 
+- [**killbill/killbill**](https://github.com/killbill/killbill) — *Contributor* · Open-Source Subscription Billing & Payments Platform (invoice adjustment, RBAC, plugin management & Java client)
 - [**stablyai/orca**](https://github.com/stablyai/orca) — *Contributor* · AI Agent & Multi-Bot Orchestration (CLI worker lifecycle, worktree orchestration & bot session runtime)
 - [**openminion/openminion**](https://github.com/openminion/openminion) — *Contributor* · Local-First AI Agent Runtime (memory conflict detection & runtime reliability)
 
