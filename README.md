@@ -1,7 +1,7 @@
 <h1 align="center">Hey 👋, I'm Jiezhou</h1>
 
 <p align="center">
-  <em>Software Engineer · Go / Java / JS · AI Agent Builder · Trading & Payments</em>
+  <em>Software Engineer · Go / Java / Rust · AI Agent Builder · Trading & Payments</em>
 </p>
 
 <p align="center">
@@ -18,7 +18,7 @@
 - 🔧 3+ years of engineering experience in **trading systems** and **cross-border payments** (acquiring, clearing, settlement, reconciliation)
 - 🚀 Focused on **Go backend engineering**, **AI Agent systems**, and **high-concurrency distributed systems**
 - 🤖 Building multi-agent workflows with **ReAct**, **Tool Calling**, **RAG**, **Plan-Execute-Replan**, and **DAG orchestration**
-- 🛠️ Heavy practitioner of AI-native engineering — **Claude Code**, **Cursor**, and project-level **`CLAUDE.md`** workflows
+- 🛠️ Practitioner of **Agentic Engineering** — building **Context Engineering** guardrails, custom workflows, and automated verification loops for complex systems
 
 ---
 
@@ -26,21 +26,17 @@
 
 | Area | Stack |
 |------|-------|
-| **Languages** | Go · Java · JavaScript / TypeScript |
-| **Trading & Payments** | Trading Core & Cashier · Clearing & Settlement · ISO 8583 / ISO 20022 · FSM & Multi-Layer Idempotency |
-| **AI & Agents** | Eino · Multi-Agent · RAG · Tool Calling · Prompt & Context Engineering |
+| **Languages** | Go · Java · Rust · TypeScript |
+| **Trading & Payments** | Trading Core & Cashier · Billing (IC++) · Clearing & Settlement · ISO 8583 / ISO 20022 · FSM & Multi-Layer Idempotency |
+| **AI & Agents** | Eino · Multi-Agent · RAG · Tool Calling · Context Engineering & Guardrails |
 | **Data & Infra** | MySQL · MongoDB · Redis · Kafka · Linux · Docker · Kubernetes |
 
 ---
 
 ### 🌐 Open Source Contributions
 
-- [**stablyai/orca**](https://github.com/stablyai/orca) *(AI Agent & Multi-Bot Orchestration)*
-  - [#72187](https://github.com/stablyai/orca/pull/72187) `Merged` — Clarified CLI guidance for stopping workers attached to external terminals
-  - [#72273](https://github.com/stablyai/orca/pull/72273) `In Review` — Exposed created worktree `instanceId` on worker orchestration effects
-  - [#72280](https://github.com/stablyai/orca/pull/72280) `In Review` — Disabled Claude Code auto-memory in bot sessions
-- [**openminion/openminion**](https://github.com/openminion/openminion) *(Local-First AI Agent Runtime)*
-  - [#878](https://github.com/openminion/openminion/pull/878) `In Review` — Added preflight conflict detection in `MemoryMerger` direct error mode
+- [**stablyai/orca**](https://github.com/stablyai/orca) — *Contributor* · AI Agent & Multi-Bot Orchestration (CLI worker lifecycle, worktree orchestration & bot session runtime)
+- [**openminion/openminion**](https://github.com/openminion/openminion) — *Contributor* · Local-First AI Agent Runtime (memory conflict detection & runtime reliability)
 
 ---
 
